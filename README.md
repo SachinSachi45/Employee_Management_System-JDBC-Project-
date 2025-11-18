@@ -1,3 +1,6 @@
+# Student Management System (JDBC)
+
+The Employee Management System is a console-based Java application designed to manage employee details efficiently using a simple text-based interface. This project demonstrates how Java can be used to create a structured, menu-driven application that performs basic CRUD operations without using any graphical user interface.
 ## Features
 - Add New Employee
 - View Employee by Id
